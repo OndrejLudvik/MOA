@@ -1,0 +1,50 @@
+
+<html class="no-js" lang="">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/Bootstrap/bootstrap.min.css">
+  <meta name="description" content="">
+
+  <meta property="og:title" content="">
+  <meta property="og:type" content="">
+  <meta property="og:url" content="">
+  <meta property="og:image" content="">
+  <meta property="og:image:alt" content="">
+
+  <link rel="icon" href="/Haiset.png" sizes="any">
+  <link rel="apple-touch-icon" href="/Haiset.png">
+
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#fafafa">
+  <script src="js/app.js" defer></script>
+</head>
+
+<body>
+<div class="MainDiv">
+  <h1>Tlak</h1>
+  <label>
+    Síla [N]
+    <input class="input-group mb-3" type="number" placeholder="Síla v N:" id="Sila">
+  </label>
+  <label>
+    Plocha [m²]
+    <input class="input-group mb-3" type="number" placeholder="Plocha v m²:" id="Plocha">
+  </label>
+  <label>
+    Tlak [Pa]
+    <input class="input-group mb-3" type="number" placeholder="Tlak v P:" id="Tlak">
+  </label>
+
+  <button class="btn btn-primary" onclick="spocitej()">Spočítat</button>
+
+  <p id="Error" class="text-danger"></p>
+</div>
+
+
+</body>
+
+</html>
