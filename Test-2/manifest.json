@@ -1,6 +1,6 @@
 {
-  "short_name": "Hello",
-  "name": "PWA Hello World",
+  "short_name": "Tlak",
+  "name": "Kalkulačka na Tlak",
   "description": "Hello :3",
   "icons": [{
     "src": "Haiset.png",
